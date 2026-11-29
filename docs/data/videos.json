@@ -1,75 +1,6 @@
 {
- "total": 29,
+ "total": 30,
  "videos": [
-  {
-   "id": "VID-10",
-   "tanggal": "2026-11-07T08:28:54Z",
-   "judul": "Pisang adalah Berri, Stroberi Bukan! Fakta Botani Mengejutkan",
-   "topik": "Secara botani, pisang termasuk buah beri sementara stroberi bukan",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 45,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "08:27:58",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Secara botani, pisang termasuk buah beri sementara stroberi bukan”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "08:28:02",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Pisang adalah Berri, Stroberi Bukan! Fakta Botani Mengejutkan” selesai, 96 kata."
-    },
-    {
-     "waktu": "08:28:02",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "08:28:23",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 42 detik."
-    },
-    {
-     "waktu": "08:28:25",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "08:28:54",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "08:28:54",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "08:28:54",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (45 detik, 1080x1920)."
-    },
-    {
-     "waktu": "08:28:54",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-11",
    "tanggal": "2026-11-08T08:42:36Z",
@@ -1380,6 +1311,75 @@
     },
     {
      "waktu": "09:54:47",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-30",
+   "tanggal": "2026-11-29T09:57:48Z",
+   "judul": "Jamur Ophiocordyceps mengendalikan semut untuk menyebarkan spora",
+   "topik": "Jamur Ophiocordyceps unilateralis mengendalikan perilaku semut untuk menyebarkan spora",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 41,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "09:56:39",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Jamur Ophiocordyceps unilateralis mengendalikan perilaku semut untuk menyebarkan spora”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "09:56:43",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Jamur Ophiocordyceps mengendalikan semut untuk menyebarkan spora” selesai, 93 kata."
+    },
+    {
+     "waktu": "09:56:43",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "7 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "09:57:18",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 39 detik."
+    },
+    {
+     "waktu": "09:57:23",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "7 dari 7 klip ditemukan."
+    },
+    {
+     "waktu": "09:57:48",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "09:57:48",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "09:57:48",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (41 detik, 1080x1920)."
+    },
+    {
+     "waktu": "09:57:48",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
