@@ -1,75 +1,6 @@
 {
- "total": 30,
+ "total": 31,
  "videos": [
-  {
-   "id": "VID-11",
-   "tanggal": "2026-11-08T08:42:36Z",
-   "judul": "Penyu Laut dan Magnet Bumi: Kembali ke Pantai Kelahiran",
-   "topik": "Penyu laut kembali ke pantai tempat mereka menetas dengan menggunakan medan magnet bumi",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 47,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "08:41:33",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Penyu laut kembali ke pantai tempat mereka menetas dengan menggunakan medan magnet bumi”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "08:41:37",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Penyu Laut dan Magnet Bumi: Kembali ke Pantai Kelahiran” selesai, 109 kata."
-    },
-    {
-     "waktu": "08:41:37",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "08:41:56",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 45 detik."
-    },
-    {
-     "waktu": "08:41:59",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "08:42:36",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "08:42:36",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "08:42:36",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (47 detik, 1080x1920)."
-    },
-    {
-     "waktu": "08:42:36",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-12",
    "tanggal": "2026-11-09T09:20:27Z",
@@ -1380,6 +1311,75 @@
     },
     {
      "waktu": "09:57:48",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-31",
+   "tanggal": "2026-11-30T11:13:46Z",
+   "judul": "Biji Alpukat Beracun? Persin & Bahaya untuk Kelinci",
+   "topik": "Biji alpukat mengandung persin, senyawa yang beracun bagi beberapa hewan seperti kelinci",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 51,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "11:12:46",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Biji alpukat mengandung persin, senyawa yang beracun bagi beberapa hewan seperti kelinci”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "11:12:52",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Biji Alpukat Beracun? Persin & Bahaya untuk Kelinci” selesai, 110 kata."
+    },
+    {
+     "waktu": "11:12:52",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "11:13:15",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 49 detik."
+    },
+    {
+     "waktu": "11:13:18",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "11:13:46",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "11:13:46",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "11:13:46",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (51 detik, 1080x1920)."
+    },
+    {
+     "waktu": "11:13:46",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
