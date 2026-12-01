@@ -1,75 +1,6 @@
 {
- "total": 31,
+ "total": 32,
  "videos": [
-  {
-   "id": "VID-12",
-   "tanggal": "2026-11-09T09:20:27Z",
-   "judul": "Burung Kolibri: Satu-satunya yang Bisa Terbang Mundur",
-   "topik": "Burung kolibri adalah satu-satunya burung yang dapat terbang mundur",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 50,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "09:19:19",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Burung kolibri adalah satu-satunya burung yang dapat terbang mundur”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "09:19:26",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Burung Kolibri: Satu-satunya yang Bisa Terbang Mundur” selesai, 109 kata."
-    },
-    {
-     "waktu": "09:19:26",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "7 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "09:19:47",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 47 detik."
-    },
-    {
-     "waktu": "09:19:52",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "7 dari 7 klip ditemukan."
-    },
-    {
-     "waktu": "09:20:27",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "09:20:27",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "09:20:27",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (50 detik, 1080x1920)."
-    },
-    {
-     "waktu": "09:20:27",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-13",
    "tanggal": "2026-11-11T08:58:02Z",
@@ -1380,6 +1311,76 @@
     },
     {
      "waktu": "11:13:46",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-32",
+   "tanggal": "2026-12-01T18:49:56Z",
+   "judul": "Kepiting Raksasa Jepang: Kaki 3,8 m & Fakta Menarik",
+   "topik": "Kepiting raksasa Jepang memiliki kaki terpanjang hingga 3,8 meter",
+   "hashtag": [
+    "#fakta",
+    "#unik",
+    "#keping"
+   ],
+   "durasi": 52,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "18:48:10",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Kepiting raksasa Jepang memiliki kaki terpanjang hingga 3,8 meter”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "18:48:15",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Kepiting Raksasa Jepang: Kaki 3,8 m & Fakta Menarik” selesai, 111 kata."
+    },
+    {
+     "waktu": "18:48:15",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "18:49:15",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 50 detik."
+    },
+    {
+     "waktu": "18:49:24",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "18:49:56",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "18:49:56",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "18:49:56",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (52 detik, 1080x1920)."
+    },
+    {
+     "waktu": "18:49:56",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
