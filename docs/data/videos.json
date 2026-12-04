@@ -1,75 +1,6 @@
 {
- "total": 33,
+ "total": 34,
  "videos": [
-  {
-   "id": "VID-14",
-   "tanggal": "2026-11-12T09:26:40Z",
-   "judul": "Mengapa Gajah Tidak Bisa Melompat? Fakta Menarik tentang Kaki Gajah",
-   "topik": "Gajah tidak dapat melompat karena struktur tulang kakinya",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 46,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "09:25:49",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Gajah tidak dapat melompat karena struktur tulang kakinya”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "09:25:55",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Mengapa Gajah Tidak Bisa Melompat? Fakta Menarik tentang Kaki Gajah” selesai, 99 kata."
-    },
-    {
-     "waktu": "09:25:55",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "09:26:15",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 44 detik."
-    },
-    {
-     "waktu": "09:26:19",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "09:26:40",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "09:26:40",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "09:26:40",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (46 detik, 1080x1920)."
-    },
-    {
-     "waktu": "09:26:40",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-15",
    "tanggal": "2026-11-13T09:13:24Z",
@@ -1381,6 +1312,76 @@
     },
     {
      "waktu": "23:59:18",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-34",
+   "tanggal": "2026-12-04T02:55:47Z",
+   "judul": "Bakteri Bioluminescent: Cahaya Hijau‑Biru di Kedalaman Laut",
+   "topik": "Bakteri bioluminescent di kedalaman laut menghasilkan cahaya hijau‑biru untuk menarik mangsa atau menghindari predator",
+   "hashtag": [
+    "#fakta",
+    "#unik",
+    "#laut"
+   ],
+   "durasi": 38,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "02:55:02",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Bakteri bioluminescent di kedalaman laut menghasilkan cahaya hijau‑biru untuk menarik mangsa atau menghindari predator”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "02:55:09",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Bakteri Bioluminescent: Cahaya Hijau‑Biru di Kedalaman Laut” selesai, 78 kata."
+    },
+    {
+     "waktu": "02:55:09",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "5 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "02:55:20",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 37 detik."
+    },
+    {
+     "waktu": "02:55:22",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "5 dari 5 klip ditemukan."
+    },
+    {
+     "waktu": "02:55:47",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "02:55:47",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "02:55:47",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (38 detik, 1080x1920)."
+    },
+    {
+     "waktu": "02:55:47",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
