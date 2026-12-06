@@ -1,75 +1,6 @@
 {
- "total": 35,
+ "total": 36,
  "videos": [
-  {
-   "id": "VID-16",
-   "tanggal": "2026-11-14T08:43:50Z",
-   "judul": "Baobab: Pohon Penyimpan Air hingga 120.000 Liter",
-   "topik": "Pohon baobab dapat menyimpan hingga 120.000 liter air dalam batangnya",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 50,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "08:42:48",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Pohon baobab dapat menyimpan hingga 120.000 liter air dalam batangnya”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "08:42:51",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Baobab: Pohon Penyimpan Air hingga 120.000 Liter” selesai, 109 kata."
-    },
-    {
-     "waktu": "08:42:51",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "08:43:07",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 48 detik."
-    },
-    {
-     "waktu": "08:43:13",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "08:43:50",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "08:43:50",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "08:43:50",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (50 detik, 1080x1920)."
-    },
-    {
-     "waktu": "08:43:50",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-17",
    "tanggal": "2026-11-16T09:07:46Z",
@@ -1382,6 +1313,75 @@
     },
     {
      "waktu": "10:20:13",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-36",
+   "tanggal": "2026-12-06T10:00:39Z",
+   "judul": "Semut Bisa Angkat Beban 50x Berat Tubuhnya! Fakta Mengejutkan",
+   "topik": "Semut dapat mengangkat beban hingga 50 kali berat tubuhnya",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 41,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "09:59:31",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Semut dapat mengangkat beban hingga 50 kali berat tubuhnya”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "09:59:36",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Semut Bisa Angkat Beban 50x Berat Tubuhnya! Fakta Mengejutkan” selesai, 96 kata."
+    },
+    {
+     "waktu": "09:59:36",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "10:00:07",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 39 detik."
+    },
+    {
+     "waktu": "10:00:11",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "10:00:39",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "10:00:39",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "10:00:39",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (41 detik, 1080x1920)."
+    },
+    {
+     "waktu": "10:00:39",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
