@@ -1,76 +1,6 @@
 {
- "total": 36,
+ "total": 37,
  "videos": [
-  {
-   "id": "VID-17",
-   "tanggal": "2026-11-16T09:07:46Z",
-   "judul": "Siput Laut Bisa Ganti Kelamin, Fakta Unik!",
-   "topik": "Siput laut dapat berubah jenis kelamin tergantung pada populasi",
-   "hashtag": [
-    "#fakta",
-    "#unik",
-    "#sains"
-   ],
-   "durasi": 44,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "09:06:59",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Siput laut dapat berubah jenis kelamin tergantung pada populasi”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "09:07:03",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Siput Laut Bisa Ganti Kelamin, Fakta Unik!” selesai, 90 kata."
-    },
-    {
-     "waktu": "09:07:03",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "09:07:19",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 42 detik."
-    },
-    {
-     "waktu": "09:07:23",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "09:07:46",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "09:07:46",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "09:07:46",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (44 detik, 1080x1920)."
-    },
-    {
-     "waktu": "09:07:46",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-18",
    "tanggal": "2026-11-17T10:19:52Z",
@@ -1382,6 +1312,75 @@
     },
     {
      "waktu": "10:00:39",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-37",
+   "tanggal": "2026-12-07T11:07:36Z",
+   "judul": "Bau Busuk Rafflesia arnoldii: Magnet Lalat Penyerbuk",
+   "topik": "Bunga Rafflesia arnoldii menghasilkan bau busuk menyerupai daging membusuk untuk menarik lalat sebagai penyerbuk",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 49,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "11:05:45",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Bunga Rafflesia arnoldii menghasilkan bau busuk menyerupai daging membusuk untuk menarik lalat sebagai penyerbuk”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "11:05:49",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Bau Busuk Rafflesia arnoldii: Magnet Lalat Penyerbuk” selesai, 108 kata."
+    },
+    {
+     "waktu": "11:05:49",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "11:06:58",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 47 detik."
+    },
+    {
+     "waktu": "11:07:05",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "11:07:36",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "11:07:36",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "11:07:36",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (49 detik, 1080x1920)."
+    },
+    {
+     "waktu": "11:07:36",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
