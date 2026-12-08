@@ -1,76 +1,6 @@
 {
- "total": 37,
+ "total": 38,
  "videos": [
-  {
-   "id": "VID-18",
-   "tanggal": "2026-11-17T10:19:52Z",
-   "judul": "Bagaimana Bakteri Usus Mempengaruhi Mood dan Perilaku",
-   "topik": "Bakteri usus dapat memengaruhi mood dan perilaku manusia",
-   "hashtag": [
-    "#fakta",
-    "#unik",
-    "#kesehatan"
-   ],
-   "durasi": 56,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "10:18:59",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Bakteri usus dapat memengaruhi mood dan perilaku manusia”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "10:19:04",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Bagaimana Bakteri Usus Mempengaruhi Mood dan Perilaku” selesai, 110 kata."
-    },
-    {
-     "waktu": "10:19:04",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "10:19:24",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 54 detik."
-    },
-    {
-     "waktu": "10:19:28",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "10:19:52",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "10:19:52",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "10:19:52",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (56 detik, 1080x1920)."
-    },
-    {
-     "waktu": "10:19:52",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-19",
    "tanggal": "2026-11-18T09:50:43Z",
@@ -1381,6 +1311,75 @@
     },
     {
      "waktu": "11:07:36",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-38",
+   "tanggal": "2026-12-08T12:55:56Z",
+   "judul": "General Sherman: Pohon Sequoia Terbesar di Dunia",
+   "topik": "Pohon sequoia General Sherman di California memiliki volume kayu lebih dari 1,4 juta kaki kubik, menjadikannya organisme tunggal terbesar",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 44,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "12:54:55",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Pohon sequoia General Sherman di California memiliki volume kayu lebih dari 1,4 juta kaki kubik, menjadikannya organisme tunggal terbesar”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "12:54:59",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “General Sherman: Pohon Sequoia Terbesar di Dunia” selesai, 100 kata."
+    },
+    {
+     "waktu": "12:54:59",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "12:55:23",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 42 detik."
+    },
+    {
+     "waktu": "12:55:26",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "12:55:56",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "12:55:56",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "12:55:56",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (44 detik, 1080x1920)."
+    },
+    {
+     "waktu": "12:55:56",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
