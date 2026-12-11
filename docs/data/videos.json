@@ -1,75 +1,6 @@
 {
- "total": 40,
+ "total": 41,
  "videos": [
-  {
-   "id": "VID-21",
-   "tanggal": "2026-11-21T09:20:01Z",
-   "judul": "Kepala Gurita? Autotomi Lengan yang Memukau",
-   "topik": "Kepala gurita dapat memutuskan diri dan bertahan selama beberapa jam, memungkinkan regenerasi tubuh",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 41,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "09:19:13",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Kepala gurita dapat memutuskan diri dan bertahan selama beberapa jam, memungkinkan regenerasi tubuh”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "09:19:17",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Kepala Gurita? Autotomi Lengan yang Memukau” selesai, 98 kata."
-    },
-    {
-     "waktu": "09:19:17",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "09:19:34",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 39 detik."
-    },
-    {
-     "waktu": "09:19:36",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "09:20:00",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "09:20:00",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "09:20:01",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (41 detik, 1080x1920)."
-    },
-    {
-     "waktu": "09:20:01",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-22",
    "tanggal": "2026-11-22T09:28:36Z",
@@ -1380,6 +1311,75 @@
     },
     {
      "waktu": "16:30:57",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-41",
+   "tanggal": "2026-12-11T17:46:09Z",
+   "judul": "Nama Rahasia Lumba‑lumba: Siulan Unik yang Memanggil Teman",
+   "topik": "Lumba‑lumba memiliki “nama” unik berupa siulan khusus untuk tiap individu dan dapat memanggil satu sama lain dengan siulan tersebut.",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 50,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "17:44:44",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Lumba‑lumba memiliki “nama” unik berupa siulan khusus untuk tiap individu dan dapat memanggil satu sama lain dengan siulan tersebut.”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "17:44:50",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Nama Rahasia Lumba‑lumba: Siulan Unik yang Memanggil Teman” selesai, 107 kata."
+    },
+    {
+     "waktu": "17:44:50",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "7 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "17:45:44",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 48 detik."
+    },
+    {
+     "waktu": "17:45:48",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "7 dari 7 klip ditemukan."
+    },
+    {
+     "waktu": "17:46:09",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "17:46:09",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "17:46:09",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (50 detik, 1080x1920)."
+    },
+    {
+     "waktu": "17:46:09",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
