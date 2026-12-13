@@ -1,75 +1,6 @@
 {
- "total": 42,
+ "total": 43,
  "videos": [
-  {
-   "id": "VID-23",
-   "tanggal": "2026-11-23T10:25:50Z",
-   "judul": "Mengapa Biji Kopi Pahit? Kafein Sebagai Pertahanan Alami",
-   "topik": "Biji kopi mengandung kafein sebagai senyawa pertahanan alami terhadap serangga",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 38,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "10:25:00",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Biji kopi mengandung kafein sebagai senyawa pertahanan alami terhadap serangga”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "10:25:04",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Mengapa Biji Kopi Pahit? Kafein Sebagai Pertahanan Alami” selesai, 90 kata."
-    },
-    {
-     "waktu": "10:25:04",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "10:25:25",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 36 detik."
-    },
-    {
-     "waktu": "10:25:28",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "10:25:50",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "10:25:50",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "10:25:50",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (38 detik, 1080x1920)."
-    },
-    {
-     "waktu": "10:25:50",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-24",
    "tanggal": "2026-11-24T12:07:22Z",
@@ -1379,6 +1310,75 @@
     },
     {
      "waktu": "16:39:50",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-43",
+   "tanggal": "2026-12-13T15:41:28Z",
+   "judul": "Air Tersembunyi Antartika Lebih Banyak dari Semua Sungai dan Danau",
+   "topik": "Tanah Antartika mengandung lebih banyak air daripada semua lautan di bumi",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 39,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "15:39:58",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Tanah Antartika mengandung lebih banyak air daripada semua lautan di bumi”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "15:40:03",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Air Tersembunyi Antartika Lebih Banyak dari Semua Sungai dan Danau” selesai, 90 kata."
+    },
+    {
+     "waktu": "15:40:03",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "15:40:50",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 37 detik."
+    },
+    {
+     "waktu": "15:40:56",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "15:41:28",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "15:41:28",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "15:41:28",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (39 detik, 1080x1920)."
+    },
+    {
+     "waktu": "15:41:28",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
