@@ -1,75 +1,6 @@
 {
- "total": 43,
+ "total": 44,
  "videos": [
-  {
-   "id": "VID-24",
-   "tanggal": "2026-11-24T12:07:22Z",
-   "judul": "Misteri Gurun Atacama: 400 Tahun Tanpa Hujan",
-   "topik": "Gurun Atacama di Chili tidak pernah hujan selama lebih dari 400 tahun",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 40,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "12:06:30",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Gurun Atacama di Chili tidak pernah hujan selama lebih dari 400 tahun”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "12:06:33",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Misteri Gurun Atacama: 400 Tahun Tanpa Hujan” selesai, 95 kata."
-    },
-    {
-     "waktu": "12:06:33",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "12:06:50",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 38 detik."
-    },
-    {
-     "waktu": "12:06:53",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "12:07:22",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "12:07:22",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "12:07:22",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (40 detik, 1080x1920)."
-    },
-    {
-     "waktu": "12:07:22",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-25",
    "tanggal": "2026-11-25T09:13:33Z",
@@ -1379,6 +1310,75 @@
     },
     {
      "waktu": "15:41:28",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-44",
+   "tanggal": "2026-12-15T21:39:01Z",
+   "judul": "Kelelawar: Mamalia Satu-satunya yang Bisa Terbang Aktif",
+   "topik": "Kelelawar adalah satu-satunya mamalia yang dapat terbang aktif",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 56,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "21:37:15",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Kelelawar adalah satu-satunya mamalia yang dapat terbang aktif”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "21:37:20",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Kelelawar: Mamalia Satu-satunya yang Bisa Terbang Aktif” selesai, 123 kata."
+    },
+    {
+     "waktu": "21:37:20",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "21:38:40",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 54 detik."
+    },
+    {
+     "waktu": "21:38:43",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "21:39:01",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "21:39:01",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "21:39:01",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (56 detik, 1080x1920)."
+    },
+    {
+     "waktu": "21:39:01",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
