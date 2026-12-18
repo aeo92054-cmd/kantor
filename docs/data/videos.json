@@ -1,75 +1,6 @@
 {
- "total": 45,
+ "total": 46,
  "videos": [
-  {
-   "id": "VID-26",
-   "tanggal": "2026-11-25T10:58:43Z",
-   "judul": "Keajaiban Gullfoss: Air Terjun 32m dengan Debit 140 m³/detik",
-   "topik": "Air terjun Gullfoss di Islandia memiliki ketinggian total 32 meter dan debit hingga 140 m³/detik",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 38,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "10:57:55",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Air terjun Gullfoss di Islandia memiliki ketinggian total 32 meter dan debit hingga 140 m³/detik”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "10:57:58",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Keajaiban Gullfoss: Air Terjun 32m dengan Debit 140 m³/detik” selesai, 88 kata."
-    },
-    {
-     "waktu": "10:57:58",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "10:58:16",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 36 detik."
-    },
-    {
-     "waktu": "10:58:20",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "10:58:42",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "10:58:42",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "10:58:43",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (38 detik, 1080x1920)."
-    },
-    {
-     "waktu": "10:58:43",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-27",
    "tanggal": "2026-11-26T10:34:18Z",
@@ -1380,6 +1311,75 @@
     },
     {
      "waktu": "08:09:38",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-46",
+   "tanggal": "2026-12-18T07:51:45Z",
+   "judul": "Kucing Dengar 64 kHz, Lebih Tinggi dari Manusia",
+   "topik": "Kucing dapat mendengar frekuensi hingga 64 kHz, jauh di atas kemampuan pendengaran manusia",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 44,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "07:50:50",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Kucing dapat mendengar frekuensi hingga 64 kHz, jauh di atas kemampuan pendengaran manusia”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "07:50:54",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Kucing Dengar 64 kHz, Lebih Tinggi dari Manusia” selesai, 98 kata."
+    },
+    {
+     "waktu": "07:50:54",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "7 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "07:51:16",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 41 detik."
+    },
+    {
+     "waktu": "07:51:19",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "7 dari 7 klip ditemukan."
+    },
+    {
+     "waktu": "07:51:45",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "07:51:45",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "07:51:45",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (44 detik, 1080x1920)."
+    },
+    {
+     "waktu": "07:51:45",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
