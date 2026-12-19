@@ -1,76 +1,6 @@
 {
- "total": 46,
+ "total": 47,
  "videos": [
-  {
-   "id": "VID-27",
-   "tanggal": "2026-11-26T10:34:18Z",
-   "judul": "Biji Kakao & Teobromin: Stimulant Alami yang Mengejutkan",
-   "topik": "Biji kakao mengandung teobromin, senyawa yang bersifat stimulant bagi manusia dan hewan",
-   "hashtag": [
-    "#fakta",
-    "#unik",
-    "#kakao"
-   ],
-   "durasi": 51,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "10:33:11",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Biji kakao mengandung teobromin, senyawa yang bersifat stimulant bagi manusia dan hewan”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "10:33:15",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Biji Kakao & Teobromin: Stimulant Alami yang Mengejutkan” selesai, 112 kata."
-    },
-    {
-     "waktu": "10:33:15",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "10:33:53",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 49 detik."
-    },
-    {
-     "waktu": "10:33:55",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "10:34:17",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "10:34:17",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "10:34:18",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (51 detik, 1080x1920)."
-    },
-    {
-     "waktu": "10:34:18",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-28",
    "tanggal": "2026-11-27T10:38:13Z",
@@ -1380,6 +1310,75 @@
     },
     {
      "waktu": "07:51:45",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-47",
+   "tanggal": "2026-12-19T07:33:12Z",
+   "judul": "Kupu‑kupu Rasakan Nektar lewat Kaki",
+   "topik": "Kupu-kupu memiliki rasa pada kaki mereka, memungkinkan mereka mendeteksi nektar",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 44,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "07:32:19",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Kupu-kupu memiliki rasa pada kaki mereka, memungkinkan mereka mendeteksi nektar”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "07:32:22",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Kupu‑kupu Rasakan Nektar lewat Kaki” selesai, 106 kata."
+    },
+    {
+     "waktu": "07:32:22",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "07:32:45",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 42 detik."
+    },
+    {
+     "waktu": "07:32:49",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "07:33:12",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "07:33:12",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "07:33:12",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (44 detik, 1080x1920)."
+    },
+    {
+     "waktu": "07:33:12",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
