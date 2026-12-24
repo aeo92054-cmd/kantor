@@ -1,75 +1,6 @@
 {
- "total": 50,
+ "total": 51,
  "videos": [
-  {
-   "id": "VID-31",
-   "tanggal": "2026-11-30T11:13:46Z",
-   "judul": "Biji Alpukat Beracun? Persin & Bahaya untuk Kelinci",
-   "topik": "Biji alpukat mengandung persin, senyawa yang beracun bagi beberapa hewan seperti kelinci",
-   "hashtag": [
-    "#fakta",
-    "#unik"
-   ],
-   "durasi": 51,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "11:12:46",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Biji alpukat mengandung persin, senyawa yang beracun bagi beberapa hewan seperti kelinci”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "11:12:52",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Biji Alpukat Beracun? Persin & Bahaya untuk Kelinci” selesai, 110 kata."
-    },
-    {
-     "waktu": "11:12:52",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "11:13:15",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 49 detik."
-    },
-    {
-     "waktu": "11:13:18",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "11:13:46",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "11:13:46",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "11:13:46",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (51 detik, 1080x1920)."
-    },
-    {
-     "waktu": "11:13:46",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-32",
    "tanggal": "2026-12-01T18:49:56Z",
@@ -1378,6 +1309,75 @@
     },
     {
      "waktu": "08:34:50",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-51",
+   "tanggal": "2026-12-24T08:25:45Z",
+   "judul": "Detak Jantung Kolibri: 1.260 Kali per Menit, Tercepat di Dunia",
+   "topik": "Burung kolibri memiliki detak jantung hingga 1.260 kali per menit saat terbang, tercepat di antara semua vertebrata",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 38,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "08:24:33",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Burung kolibri memiliki detak jantung hingga 1.260 kali per menit saat terbang, tercepat di antara semua vertebrata”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "08:24:35",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Detak Jantung Kolibri: 1.260 Kali per Menit, Tercepat di Dunia” selesai, 92 kata."
+    },
+    {
+     "waktu": "08:24:35",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "08:25:19",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 36 detik."
+    },
+    {
+     "waktu": "08:25:24",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "08:25:45",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "08:25:45",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "08:25:45",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (38 detik, 1080x1920)."
+    },
+    {
+     "waktu": "08:25:45",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
