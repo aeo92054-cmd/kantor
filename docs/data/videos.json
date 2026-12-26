@@ -1,76 +1,6 @@
 {
- "total": 51,
+ "total": 52,
  "videos": [
-  {
-   "id": "VID-32",
-   "tanggal": "2026-12-01T18:49:56Z",
-   "judul": "Kepiting Raksasa Jepang: Kaki 3,8 m & Fakta Menarik",
-   "topik": "Kepiting raksasa Jepang memiliki kaki terpanjang hingga 3,8 meter",
-   "hashtag": [
-    "#fakta",
-    "#unik",
-    "#keping"
-   ],
-   "durasi": 52,
-   "status": "siap",
-   "youtube": null,
-   "peristiwa": [
-    {
-     "waktu": "18:48:10",
-     "dari": "Si Pemburu Tren",
-     "ke": "Penulis Naskah",
-     "pesan": "Topik hari ini: “Kepiting raksasa Jepang memiliki kaki terpanjang hingga 3,8 meter”. Tolong tulis naskahnya."
-    },
-    {
-     "waktu": "18:48:15",
-     "dari": "Penulis Naskah",
-     "ke": "Sutradara",
-     "pesan": "Naskah “Kepiting Raksasa Jepang: Kaki 3,8 m & Fakta Menarik” selesai, 111 kata."
-    },
-    {
-     "waktu": "18:48:15",
-     "dari": "Sutradara",
-     "ke": "Pengisi Suara",
-     "pesan": "6 adegan siap. Tolong rekam suaranya."
-    },
-    {
-     "waktu": "18:49:15",
-     "dari": "Pengisi Suara",
-     "ke": "Pencari Visual",
-     "pesan": "Suara selesai, total 50 detik."
-    },
-    {
-     "waktu": "18:49:24",
-     "dari": "Pencari Visual",
-     "ke": "Editor",
-     "pesan": "6 dari 6 klip ditemukan."
-    },
-    {
-     "waktu": "18:49:56",
-     "dari": "Editor",
-     "ke": "Musik",
-     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
-    },
-    {
-     "waktu": "18:49:56",
-     "dari": "Musik",
-     "ke": "QC",
-     "pesan": "Folder music/ kosong, video tanpa musik latar."
-    },
-    {
-     "waktu": "18:49:56",
-     "dari": "QC",
-     "ke": "Uploader",
-     "pesan": "Lolos QC (52 detik, 1080x1920)."
-    },
-    {
-     "waktu": "18:49:56",
-     "dari": "Uploader",
-     "ke": "Channel",
-     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
-    }
-   ]
-  },
   {
    "id": "VID-33",
    "tanggal": "2026-12-02T23:59:18Z",
@@ -1378,6 +1308,75 @@
     },
     {
      "waktu": "08:25:45",
+     "dari": "Uploader",
+     "ke": "Channel",
+     "pesan": "Upload dimatikan. Video siap di output/final.mp4."
+    }
+   ]
+  },
+  {
+   "id": "VID-52",
+   "tanggal": "2026-12-26T08:17:47Z",
+   "judul": "Moonquake: Getaran Bulan yang Bisa Bertahan Berjam‑jam",
+   "topik": "Bulan mengalami getaran seismik (moonquakes) yang dapat berlangsung berjam‑jam",
+   "hashtag": [
+    "#fakta",
+    "#unik"
+   ],
+   "durasi": 46,
+   "status": "siap",
+   "youtube": null,
+   "peristiwa": [
+    {
+     "waktu": "08:16:38",
+     "dari": "Si Pemburu Tren",
+     "ke": "Penulis Naskah",
+     "pesan": "Topik hari ini: “Bulan mengalami getaran seismik (moonquakes) yang dapat berlangsung berjam‑jam”. Tolong tulis naskahnya."
+    },
+    {
+     "waktu": "08:16:41",
+     "dari": "Penulis Naskah",
+     "ke": "Sutradara",
+     "pesan": "Naskah “Moonquake: Getaran Bulan yang Bisa Bertahan Berjam‑jam” selesai, 102 kata."
+    },
+    {
+     "waktu": "08:16:41",
+     "dari": "Sutradara",
+     "ke": "Pengisi Suara",
+     "pesan": "6 adegan siap. Tolong rekam suaranya."
+    },
+    {
+     "waktu": "08:17:22",
+     "dari": "Pengisi Suara",
+     "ke": "Pencari Visual",
+     "pesan": "Suara selesai, total 44 detik."
+    },
+    {
+     "waktu": "08:17:25",
+     "dari": "Pencari Visual",
+     "ke": "Editor",
+     "pesan": "6 dari 6 klip ditemukan."
+    },
+    {
+     "waktu": "08:17:47",
+     "dari": "Editor",
+     "ke": "Musik",
+     "pesan": "Video dirakit dengan subtitle format 9:16. Tolong pasang soundtrack."
+    },
+    {
+     "waktu": "08:17:47",
+     "dari": "Musik",
+     "ke": "QC",
+     "pesan": "Folder music/ kosong, video tanpa musik latar."
+    },
+    {
+     "waktu": "08:17:47",
+     "dari": "QC",
+     "ke": "Uploader",
+     "pesan": "Lolos QC (46 detik, 1080x1920)."
+    },
+    {
+     "waktu": "08:17:47",
      "dari": "Uploader",
      "ke": "Channel",
      "pesan": "Upload dimatikan. Video siap di output/final.mp4."
